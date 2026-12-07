@@ -34,7 +34,7 @@ document.getElementById("serviceForm")?.addEventListener("submit", event => {
     `Kendala: ${data.get("need")}`
   ].join("\n");
 
-  const url = `https://wa.me/${SPRAYERCARE_WHATSAPP}?text=${encodeURIComponent(message)}`;
+  const url = `https://wa.me/${6282228266317}?text=${encodeURIComponent(message)}`;
 
   window.open(url, "_blank", "noopener,noreferrer");
 });
