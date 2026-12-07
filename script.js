@@ -1,6 +1,6 @@
 
 // KONFIGURASI WHATSAPP SPRAYERCARE
-const SPRAYERCARE_WHATSAPP = "6282228266317";
+const  "6282228266317"= "6282228266317";
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
